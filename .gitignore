@@ -1,6 +1,3 @@
 node_modules
 dist
 .env
-local.db
-local.db-shm
-local.db-wal
